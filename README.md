@@ -5,7 +5,7 @@ A sleek, modern, and responsive single-page **Dictionary App** built using **Boo
 
 🌐 **Live Demo & Screenshot**  
 <br>
-➡️ [Live Link](https://your-live-site-link.com)  
+➡️ [Live Link](https://dictionary-bro.vercel.app/)  
 <br>
 ![Dictionary App Screenshot](/res/img/image.png)
 
