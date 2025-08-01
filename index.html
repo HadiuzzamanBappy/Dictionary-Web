@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dictionary</title>
+    <link rel="shortcut icon" href="/res/img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="/res/css/bootstrap-icons.css">
+    <link rel="stylesheet" href="/res/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="app-title">Dictionary</h1>
+            <div class="controls">
+                <button id="theme-toggler" class="control-btn">
+                    <i class="bi bi-sun-fill"></i>
+                </button>
+                <button id="history-btn" class="control-btn">
+                    <i class="bi bi-clock-history"></i>
+                </button>
+                <button id="bookmarks-btn" class="control-btn">
+                    <i class="bi bi-bookmark-star-fill"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Search Area -->
+        <div class="search-area">
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search for a word...">
+                <button id="speech-btn" class="control-btn speech-btn">
+                    <i class="bi bi-mic-fill"></i>
+                </button>
+                <button id="search-btn" class="control-btn search-icon-btn">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+        </div>
+
+        <main>
+            <!-- Word of the Day -->
+            <section id="word-of-the-day-section" class="card">
+                <div class="card-header">
+                    <h2>Word of the Day</h2>
+                    <button id="refresh-word-btn" class="control-btn">
+                        <i class="bi bi-arrow-repeat"></i>
+                    </button>
+                </div>
+                <div id="word-of-the-day-content" class="card-content"></div>
+            </section>
+
+            <!-- Results -->
+            <div id="results-container"></div>
+        </main>
+
+        <!-- Modals -->
+        <div id="history-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">×</span>
+                <h2>Search History</h2>
+                <ul id="history-list"></ul>
+                <button id="clear-history-btn" class="clear-btn">Clear History</button>
+            </div>
+        </div>
+
+        <div id="bookmarks-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">×</span>
+                <h2>Bookmarked Words</h2>
+                <ul id="bookmarks-list"></ul>
+                <button id="clear-bookmarks-btn" class="clear-btn">Clear Bookmarks</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/res/js/service-worker.js"></script>
+    <script src="/res/js/script.js"></script>
+</body>
+</html>
